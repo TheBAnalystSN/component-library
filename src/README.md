@@ -28,9 +28,10 @@ main.tsx
 README.md
 reflection.md
 
-
 ## Setup
+
 1. Install dependencies:
+
 ```bash
 npm install
 
