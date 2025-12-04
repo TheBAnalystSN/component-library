@@ -8,6 +8,7 @@
     "types": ["vitest"],
     "jsx": "react-jsx",
     "moduleResolution": "bundler",
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+    "strict": true    
   }
 }
