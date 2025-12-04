@@ -5,3 +5,10 @@
     { "path": "./tsconfig.node.json" }
   ]
 }
+{
+  "compilerOptions": {
+    "types": ["vitest"],
+    "jsx": "react-jsx",
+    "moduleResolution": "bundler"
+  }
+}
