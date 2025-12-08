@@ -1,6 +1,6 @@
 import React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
-import { AlertBox } from './AlertBox';
+import { describe, it, vi, expect } from 'vitest';
 
 describe('AlertBox', () => {
   it('renders the message and triggers onClose', () => {
